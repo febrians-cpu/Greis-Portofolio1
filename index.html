@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Greis Liling - Mahasiswa Teknik Informatika">
+    <title>Greis Liling | Futuristic Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="neon-spinner"></div>
+        <p>MEMUAT SISTEM...</p>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Background Particles -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo">Greis<span>_</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#resume">Riwayat</a></li>
+            <li><a href="#projects">Karya</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="theme-btn"><i class="fas fa-sun"></i></button>
+        </div>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content reveal">
+                <p class="status-badge glass">Mahasiswa Teknik Informatika</p>
+                <h1>Greis <br><span class="neon-text">Liling</span></h1>
+                <h2 class="typewriter">Saya berfokus pada <span id="typed-text"></span><span class="cursor">|</span></h2>
+                <p class="desc">Mengeksplorasi dunia teknologi dengan antusiasme tinggi untuk menciptakan solusi digital yang efisien dan inovatif. NIM: 224611207.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-neon">Lihat Portofolio <i class="fas fa-rocket"></i></a>
+                    <a href="#" class="btn btn-glass">Unduh Resume <i class="fas fa-download"></i></a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item glass"><span class="neon-green">1</span><p>Projects</p></div>
+                    <div class="stat-item glass"><span class="neon-green">1</span><p>Organisasi</p></div>
+                </div>
+            </div>
+            <div class="hero-img reveal right">
+                <div class="img-wrapper glass-circle">
+                    <!-- FOTO PROFIL: Pastikan fotomu bernama profil.jpg -->
+                    <img src="WhatsApp Image 2026-06-05 at 08.21.53.jpeg" alt="Greis Liling">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. TENTANG SAYA -->
+    <section id="about" class="about">
+        <h2 class="section-title reveal">Tentang <span class="neon-text">Saya</span></h2>
+        <div class="about-grid">
+            <div class="about-text glass reveal">
+                <h3>console.log("Welcome!");</h3>
+                <p>Sebagai mahasiswi Teknik Informatika, saya sangat tertarik pada logika komputasi dan pengembangan sistem. Ketertarikan saya berawal dari keinginan untuk memahami bagaimana barisan kode dapat diolah menjadi sebuah program yang memecahkan masalah di dunia nyata.</p>
+                
+                <h4 class="mt-4">Perangkat & Bahasa</h4>
+                <div class="tech-icons">
+                    <i class="fab fa-html5" title="HTML5"></i>
+                    <i class="fab fa-css3-alt" title="CSS3"></i>
+                    <i class="fab fa-js" title="JavaScript"></i>
+                </div>
+            </div>
+            <div class="skills glass reveal right">
+                <h3>Level Kompetensi</h3>
+                <div class="skill-bar">
+                    <div class="skill-info"><span>Pengembangan Web (Web Dev)</span><span>25%</span></div>
+                    <div class="progress-bg"><div class="progress-fill neon-green-bg" data-width="25%"></div></div>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-info"><span>Internet of Things (IoT)</span><span>30%</span></div>
+                    <div class="progress-bg"><div class="progress-fill neon-pink-bg" data-width="30%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PENDIDIKAN & PENGALAMAN -->
+    <section id="resume" class="resume">
+        <h2 class="section-title reveal">Catatan <span class="neon-text">Riwayat</span></h2>
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass">
+                    <span class="date">2024 - Sekarang</span>
+                    <h3>Mahasiswa Teknik Informatika</h3>
+                    <h4>Universitas / Institut</h4>
+                    <p>Mendalami bidang Pengembangan Web Terapan dan Infrastruktur Jaringan Komputer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PROJECT SHOWCASE -->
+    <section id="projects" class="projects">
+        <h2 class="section-title reveal">Etalase <span class="neon-text">Karya</span></h2>
+        
+        <div class="empty-project glass reveal">
+            <i class="fas fa-folder-open neon-green"></i>
+            <h3>Belum ada project saat ini</h3>
+            <p>Dokumentasi karya dan portofolio terbaru akan segera diunggah ke halaman ini.</p>
+        </div>
+    </section>
+
+    <!-- 5. GITHUB STATS -->
+    <section class="stats-certs reveal">
+        <div class="stats-grid single-item">
+            <div class="github-stats glass">
+                <h3><i class="fab fa-github"></i> Aktivitas GitHub</h3>
+                <div class="git-info">
+                    <div class="git-box"><h4>2</h4><p>Repositories</p></div>
+                    <div class="git-box"><h4>2</h4><p>Commits ( All Year )</p></div>
+                    <div class="git-box"><h4>C</h4><p>Top Language</p></div>
+                </div>
+                <!-- Mockup GitHub Graph -->
+                <div class="git-graph">
+                    <div class="graph-blocks"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. KONTAK -->
+    <section id="contact" class="contact">
+        <h2 class="section-title reveal">Hubungi <span class="neon-text">Saya</span></h2>
+        <div class="contact-container">
+            <div class="contact-info glass reveal">
+                <h3>Sapa Saya!</h3>
+                <p>Jangan ragu untuk mengirimkan pesan jika Anda ingin berdiskusi mengenai teknologi, peluang kerja sama, atau sekadar bertukar pikiran.</p>
+            </div>
+            <div class="contact-form glass reveal right">
+                <form id="cyberForm">
+                    <div class="input-box">
+                        <input type="text" id="name" required>
+                        <label>Nama Lengkap</label>
+                    </div>
+                    <div class="input-box">
+                        <input type="email" id="email" required>
+                        <label>Alamat Email</label>
+                    </div>
+                    <div class="input-box">
+                        <textarea id="message" rows="4" required></textarea>
+                        <label>Tulis Pesan...</label>
+                    </div>
+                    <div class="form-message" id="formMessage"></div>
+                    <button type="submit" class="btn btn-neon w-100">Kirim Sekarang <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="glass-footer">
+        <p>&copy; 2026 Greis Liling. Dibuat dengan <i class="fas fa-code neon-pink"></i> dan logika.</p>
+        <a href="#home" class="back-to-top"><i class="fas fa-chevron-up"></i></a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
